@@ -1,0 +1,4 @@
+Found 120 PPM images to process on GPU.
+Successfully processed 120 images.
+Total GPU kernel execution time: 2.0832 ms
+Average GPU time per image: 0.0174 ms
